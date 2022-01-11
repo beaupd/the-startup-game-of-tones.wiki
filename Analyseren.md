@@ -58,9 +58,11 @@ Vaak itereren volgens de dev-lifecycle en dit goed bijhouden door het te documen
 ### Analyseert een vraag en volgt de aangeboden oplossingsrichting.
 Het probleem, waar ons project de oplossing voor is, goed beschrijven. En via de dev-lifecycle tot een volledige oplossing komen.
 
-### Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
+### Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren.
+In de oplossing of in de wiki aangeboden principes en conventies uit de les terug te kunnen zien en hier een omschrijving van.
 
 ### Schetst om gedachten en processen te verkennen.
+Doormiddel van schetsen micro-interacties uitdenken en vormgeven, en deze schetsen op github plaatsen en in de wiki terug zien.
 
 ## Lerend vermogen
 ### Benoemt behandelde internationale ontwikkelingen in het vakgebied.
