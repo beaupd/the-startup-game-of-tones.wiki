@@ -66,5 +66,6 @@ Doormiddel van schetsen micro-interacties uitdenken en vormgeven, en deze schets
 
 ## Lerend vermogen
 ### Benoemt behandelde internationale ontwikkelingen in het vakgebied.
+
 ### Maakt aangeboden materie eigen en gebruikt dit bij leertaken.
 ### Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze opnoemen.
