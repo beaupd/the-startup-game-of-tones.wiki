@@ -19,5 +19,6 @@ Om zeker te weten dat wij het doel deze sprint gaan behalen gaan we van te voren
 * L: Maakt aangeboden materie eigen en gebruikt dit bij leertaken.
 * L: Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze opnoemen.
 
+In het volgende kopje gaan we per onderdeel uitschrijven hoe we hier aan gaan doen en er een checkbox van maken.
 
 
