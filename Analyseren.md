@@ -26,28 +26,40 @@ Om het doel van de opdracht en alle gedragscriteria te bereiken gaan we een chec
 ## Methodisch handelen
 ### Volgt binnen de projecten de aangeboden fasering van de development-lifecycle.
 Stapgewijs werken volgend de dev-lifecycle en dit documenteren in de github wiki.
+
 ### Past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
 Front-end: hier gaan we aan voldoen door de code semantisch te schrijven, en het volgens code conventies toegankelijk te maken.
 Interface design: 
+
 ### Realiseert een oplossing voor een opdrachtgever.
 Het probleem vaststellen en uitschrijven, en de oplossing volledig op github zetten en omschrijven hoe deze oplossing het probleem oplost.
+
 ## Samenwerken
 ### Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
 Schieten issues in op github.
+
 ### Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
 Issues behandelen, reacties plaatsen en close met een commit.
+
 ### Handelt respectvol naar anderen.
 Om de week houden we een meeting. Hierin vragen we of de werksfeer fijn, efficient en goed is voor iedereen
+
 ## Communiceren
 ### Luistert naar wat een ander zegt en neemt dit serieus.
 Issues serieus nemen door ze te behandelen er op te reageren en ze te close met een commit.
+
 ### Kan binnen de squad ontwerp keuzes, eigen ideeën en producten begrijpelijk verwoorden.
 Dit gaan we doen door micro interaction designs samen te maken en goed te beargumenteren waarom we bepaalde design keuzes maken en dit documenteren.
+
 ### Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
+Vaak itereren volgens de dev-lifecycle en dit goed bijhouden door het te documenteren in de wiki.
 
 ## Probleem oplossend vermogen
 ### Analyseert een vraag en volgt de aangeboden oplossingsrichting.
+Het probleem, waar ons project de oplossing voor is, goed beschrijven. En via de dev-lifecycle tot een volledige oplossing komen.
+
 ### Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
+
 ### Schetst om gedachten en processen te verkennen.
 
 ## Lerend vermogen
