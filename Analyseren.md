@@ -72,3 +72,4 @@ Behandelde internationale ontwikkelingen in de readme uitleggen.
 Aangeboden materie uit de les terug zien in de oplossing en hierover schrijven in reflectie momenten. En in de wiki omschrijven welke principes en conventies je hebt toegepast.
 
 ### Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze opnoemen.
+Samen een passend plan van aanpak maken op basis van onze capaciteiten en de tijd, en in het eindproduct terug zien dat dit kloppend is en daadwerkelijk zo uitkomt.
