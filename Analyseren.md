@@ -66,6 +66,9 @@ Doormiddel van schetsen micro-interacties uitdenken en vormgeven, en deze schets
 
 ## Lerend vermogen
 ### Benoemt behandelde internationale ontwikkelingen in het vakgebied.
+Behandelde internationale ontwikkelingen in de readme uitleggen.
 
 ### Maakt aangeboden materie eigen en gebruikt dit bij leertaken.
+Aangeboden materie uit de les terug zien in de oplossing en hierover schrijven in reflectie momenten. En in de wiki omschrijven welke principes en conventies je hebt toegepast.
+
 ### Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze opnoemen.
