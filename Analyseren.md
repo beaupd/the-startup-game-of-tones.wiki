@@ -17,7 +17,7 @@ Om zeker te weten dat wij het doel deze sprint gaan behalen gaan we van te voren
 * P: Schetst om gedachten en processen te verkennen.
 * L: Benoemt behandelde internationale ontwikkelingen in het vakgebied.
 * L: Maakt aangeboden materie eigen en gebruikt dit bij leertaken.
-* L:
+* L: Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze opnoemen.
 
 
 
