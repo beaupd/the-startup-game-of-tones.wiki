@@ -33,7 +33,7 @@ Interface design:
 Het probleem vaststellen en uitschrijven, en de oplossing volledig op github zetten en omschrijven hoe deze oplossing het probleem oplost.
 ## Samenwerken
 ### Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
-
+Schieten issues in op github.
 ### Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
 
 ### Handelt respectvol naar anderen.
