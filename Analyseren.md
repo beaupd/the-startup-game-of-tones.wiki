@@ -35,11 +35,12 @@ Het probleem vaststellen en uitschrijven, en de oplossing volledig op github zet
 ### Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
 Schieten issues in op github.
 ### Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
-
+Issues behandelen, reacties plaatsen en close met een commit.
 ### Handelt respectvol naar anderen.
-
+Om de week houden we een meeting. Hierin vragen we of de werksfeer fijn, efficient en goed is voor iedereen
 ## Communiceren
 ### Luistert naar wat een ander zegt en neemt dit serieus.
+
 ### Kan binnen de squad ontwerp keuzes, eigen ideeën en producten begrijpelijk verwoorden.
 ### Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
 
