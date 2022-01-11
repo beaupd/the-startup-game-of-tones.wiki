@@ -23,31 +23,31 @@ In het volgende kopje gaan we per onderdeel uitschrijven hoe we hier aan gaan do
 # Hoe ?
 Om het doel van de opdracht en alle gedragscriteria te bereiken gaan we een checklist uitschrijven van alle gedragscriteria, om zo gedurende het project de hele lijst af te gaan. 
 
-### Methodisch handelen
-#### Volgt binnen de projecten de aangeboden fasering van de development-lifecycle.
+## Methodisch handelen
+### Volgt binnen de projecten de aangeboden fasering van de development-lifecycle.
 Stapgewijs werken volgend de dev-lifecycle en dit documenteren in de github wiki.
-#### Past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
+### Past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
 
-#### Realiseert een oplossing voor een opdrachtgever.
+### Realiseert een oplossing voor een opdrachtgever.
 
-### Samenwerken
-#### Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
+## Samenwerken
+### Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
 
-#### Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
+### Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
 
-#### Handelt respectvol naar anderen.
+### Handelt respectvol naar anderen.
 
-### Communiceren
-#### Luistert naar wat een ander zegt en neemt dit serieus.
-#### Kan binnen de squad ontwerp keuzes, eigen ideeën en producten begrijpelijk verwoorden.
-#### Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
+## Communiceren
+### Luistert naar wat een ander zegt en neemt dit serieus.
+### Kan binnen de squad ontwerp keuzes, eigen ideeën en producten begrijpelijk verwoorden.
+### Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
 
-### Probleem oplossend vermogen
-#### Analyseert een vraag en volgt de aangeboden oplossingsrichting.
-#### Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
-#### Schetst om gedachten en processen te verkennen.
+## Probleem oplossend vermogen
+### Analyseert een vraag en volgt de aangeboden oplossingsrichting.
+### Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
+### Schetst om gedachten en processen te verkennen.
 
-### Lerend vermogen
-#### Benoemt behandelde internationale ontwikkelingen in het vakgebied.
-#### Maakt aangeboden materie eigen en gebruikt dit bij leertaken.
-#### Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze opnoemen.
+## Lerend vermogen
+### Benoemt behandelde internationale ontwikkelingen in het vakgebied.
+### Maakt aangeboden materie eigen en gebruikt dit bij leertaken.
+### Toont beginnend inzicht in eigen capaciteiten en beperkingen en kan deze opnoemen.
