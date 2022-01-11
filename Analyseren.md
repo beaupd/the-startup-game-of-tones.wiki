@@ -5,3 +5,19 @@ Om zeker te weten dat wij het doel deze sprint gaan behalen gaan we van te voren
 
 * M: Volgt binnen de projecten de aangeboden fasering van de development-lifecycle.
 * M: Past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
+* M: Realiseert een oplossing voor een opdrachtgever.
+* S: Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
+* S: Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
+* S: Handelt respectvol naar anderen.
+* C: Luistert naar wat een ander zegt en neemt dit serieus.
+* C: Kan binnen de squad ontwerp keuzes, eigen ideeën en producten begrijpelijk verwoorden.
+* C: Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
+* P: Analyseert een vraag en volgt de aangeboden oplossingsrichting.
+* P: Gebruikt aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving om een passende oplossing voor een opdrachtgever te realiseren
+* P: Schetst om gedachten en processen te verkennen.
+* L: Benoemt behandelde internationale ontwikkelingen in het vakgebied.
+* L: Maakt aangeboden materie eigen en gebruikt dit bij leertaken.
+* L:
+
+
+
