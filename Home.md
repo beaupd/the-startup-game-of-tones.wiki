@@ -12,4 +12,6 @@ Hieronder is een lijst van alle pagina's die zich in de wiki bevinden.
 * [Integreren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren)
 * [Testen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Testen)
 
+***
+
 
