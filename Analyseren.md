@@ -21,4 +21,7 @@ Om zeker te weten dat wij het doel deze sprint gaan behalen gaan we van te voren
 
 In het volgende kopje gaan we per onderdeel uitschrijven hoe we hier aan gaan doen en er een checkbox van maken.
 # Hoe ?
+Om het doel van de opdracht en alle gedragscriteria te bereiken gaan we een checklist uitschrijven van alle gedragscriteria, om zo gedurende het project de hele lijst af te gaan. 
 
+### Methodisch handelen
+#### Volgt binnen de projecten de aangeboden fasering van de development-lifecycle.
