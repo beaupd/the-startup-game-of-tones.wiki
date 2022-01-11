@@ -1,7 +1,6 @@
 # Wat ?
 Dit is de wiki homepagina van "The startup game of tones", dit is een opdracht voor sprint 6, in deze opdracht gaan we een webapp maken voor een startup. Deze wiki is gemaakt om het proces van het komen tot een oplossing te documenteren en zo inzichtelijk mogelijk te maken, om zo de lezer mee te nemen in de reis van probleem tot oplossing.
 
-***
 
 Hieronder is een lijst van alle pagina's die zich in de wiki bevinden.
 * [Gedragscriteria](https://github.com/beaupd/the-startup-game-of-tones/wiki/Gedragscriteria)
