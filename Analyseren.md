@@ -27,10 +27,10 @@ Om het doel van de opdracht en alle gedragscriteria te bereiken gaan we een chec
 ### Volgt binnen de projecten de aangeboden fasering van de development-lifecycle.
 Stapgewijs werken volgend de dev-lifecycle en dit documenteren in de github wiki.
 ### Past aangeboden principes en conventies op het gebied van frontend, interface design en vormgeving toe.
-Front-end: hier gaan we aan voldoen om de code semantisch te schrijven, en het volgens code conventies toegankelijk te maken.
+Front-end: hier gaan we aan voldoen door de code semantisch te schrijven, en het volgens code conventies toegankelijk te maken.
 Interface design: 
 ### Realiseert een oplossing voor een opdrachtgever.
-
+Het probleem vaststellen en uitschrijven, en de oplossing volledig op github zetten en omschrijven hoe deze oplossing het probleem oplost.
 ## Samenwerken
 ### Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
 
