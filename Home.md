@@ -6,7 +6,10 @@ Dit is de wiki homepagina van "The startup game of tones", dit is een opdracht v
 Hieronder is een lijst van alle pagina's die zich in de wiki bevinden.
 * [Gedragscriteria](https://github.com/beaupd/the-startup-game-of-tones/wiki/Gedragscriteria)
 * [Code conventions & Technieken](https://github.com/beaupd/the-startup-game-of-tones/wiki/Code-conventies-&-Technieken)
-* [Analyseren]()
-* [Analyseren]()
+* [Analyseren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Analyseren)
+* [Ontwerpen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Ontwerpen)
+* [Bouwen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Bouwen)
+* [Integreren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren)
+* [Testen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Testen)
 
 
