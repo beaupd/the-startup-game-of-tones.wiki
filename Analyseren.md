@@ -31,9 +31,9 @@ Om het doel van de opdracht en alle gedragscriteria te bereiken gaan we een chec
 #### Realiseert een oplossing voor een opdrachtgever.
 
 ### Samenwerken
-#### [x] Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
+#### Werkt in teams, laat zich hierbij begeleiden en geeft feedback aan teamleden.
 
-[x] #### Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
+#### Draagt verantwoording voor eigen resultaten en verwerkt ontvangen feedback.
 
 #### Handelt respectvol naar anderen.
 
