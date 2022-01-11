@@ -40,8 +40,9 @@ Issues behandelen, reacties plaatsen en close met een commit.
 Om de week houden we een meeting. Hierin vragen we of de werksfeer fijn, efficient en goed is voor iedereen
 ## Communiceren
 ### Luistert naar wat een ander zegt en neemt dit serieus.
-
+Issues serieus nemen door ze te behandelen er op te reageren en ze te close met een commit.
 ### Kan binnen de squad ontwerp keuzes, eigen ideeën en producten begrijpelijk verwoorden.
+Dit gaan we doen door micro interaction designs samen te maken en goed te beargumenteren waarom we bepaalde design keuzes maken en dit documenteren.
 ### Documenteert volgens aangeboden richtlijnen en houdt voortgang bij.
 
 ## Probleem oplossend vermogen
