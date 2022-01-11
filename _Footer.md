@@ -1,1 +1,1 @@
-Door [Beau](https://github.com/beaupd/) & [Finn](https://github.com/finnvb/)
+Door [Beau Dekker](https://github.com/beaupd/) & [Finn van Bekkum](https://github.com/finnvb/)
