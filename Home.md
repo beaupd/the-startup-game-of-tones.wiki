@@ -1,1 +1,1 @@
-Welcome to the the-startup-game-of-tones wiki!
+Dit is de wiki homepagina van "The startup game of tones", dit is een opdracht voor sprint 6, in deze opdracht gaan we een webapp maken voor een startup. Deze wiki is gemaakt om het proces van het komen tot een oplossing te documenteren en zo inzichtelijk mogelijk te maken, om zo de lezer mee te nemen in de reis van probleem tot oplossing.
