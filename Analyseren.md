@@ -1,6 +1,6 @@
 ## Database
 De opdrachtgevers hebben meerdere gave complexe functies in gedachten. Zoals gebruikers met hun eigen progressie (hoe ver ze zijn in de app welk volume, chapter, subchapter en les) en eigen recordings (zelf opgenomen geluidsfragmenten bij bepaalde lessen). Hier komt een Database bij kijken. Daarnaast is de routing van de app erg complex je hebt volumes, chapters, subchapters en elke subchapter heeft 4 lessen van theory naar praktijk gericht. Om dit zo dynamisch mogelijk te maken gaan wij een CMS(content management system) gebruiken. Een zo goed als mogelijk CMS heeft een goede structuur. Omdat dit CMS erg belangrijk is voor het grootste aantal van de pagina's ga ik hiermee beginnen. Allereerst ga ik bedenken hoe de structuur van de routing is en daarna hoe de structuur binnen het CMS is. In het vorige prototype heb ik al uitgedacht wat de structuur van de routing is, maar heb ik een nogal chaotische structuur binnen het CMS hierdoor liep het hele project een beetje inefficient. Daarom ga ik nu uitdenken hoe ik een logische structuur binnen het CMS ga hanteren. 
 
-Allereerst is hier de routing structuur van de content:
+Allereerst is hier de routing structuur van de website vanaf pages:
 ![Routing diagram van het project](https://github.com/beaupd/the-startup-game-of-tones/blob/main/assets/route_diagram.png)
 
