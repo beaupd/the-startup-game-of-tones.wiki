@@ -118,4 +118,5 @@ Dit is het schema van de chapter component type.
 }
 ```
 Dit is het uiteindelijk gebouwde json schema van de subchapter component type.
+Tijdens de [integratie](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren) integreren we de json schema's op de strapi
 
