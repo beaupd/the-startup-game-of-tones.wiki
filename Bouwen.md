@@ -1,4 +1,4 @@
-# Database
+## Database
 Samen met de admin interface van de strapi app en door in de code te duiken, omdat strapi helemaal open-source en in javascript is kan dit, ben ik tot een paar JSON schema's gekomen waarvan het CMS zijn structuur krijgt. Hieronder zijn alle schema's met bijbehorende component/collection type naam:
 ```json
 {
