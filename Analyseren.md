@@ -8,8 +8,8 @@ Er zijn dus meerdere volumes, chapters per volumes en subchapters per chapter. Z
 ```typescript
 Content:
   > Title > String
-  > Color > Option(String) # Blue, Green, Yellow of Orange
-  > Markdown > Rich text # Markdown met jsx (MDX)
+  > Color > Option(String) // Blue, Green, Yellow of Orange
+  > Markdown > Rich text // Markdown met jsx (MDX)
 
 
 
