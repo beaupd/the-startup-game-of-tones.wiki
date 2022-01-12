@@ -3,4 +3,4 @@ De opdrachtgevers hebben meerdere gave complexe functies in gedachten. Zoals geb
 
 Allereerst is hier de routing structuur van de website vanaf pages:
 ![Routing diagram van het project](https://github.com/beaupd/the-startup-game-of-tones/blob/main/assets/route_diagram.png)
-
+Er zijn dus meerdere volumes, chapters per volumes en subchapters per chapter. Zoals aangegeven in het diagram. De dynamische content vanuit het CMS is alleen voor deze pagina's en Theory, Practice, Action en Exercise per subchapter. Eerst heb ik de database types bedacht die nodig zijn om een volledige structuur te maken voor deze dynamische content
