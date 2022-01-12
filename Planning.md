@@ -1,3 +1,3 @@
 # Week 1
 ## Plan van aanpak
-Finn's prototype en Beau's prototype samenvoegen. We gaan door itereren op het beste van beide prototypes, vooral de frontend van Finn en de frameworks/backend van Beau. En uitleggen hoe beide prototypes werken zodat we efficient door kunnen werken op elkaars werk.
+Finn's prototype en Beau's prototype samenvoegen. We gaan door itereren op het beste van beide prototypes, vooral de frontend van Finn en de frameworks/backend van Beau. En uitleggen hoe beide prototypes werken zodat we efficient door kunnen werken op elkaars werk. Finn gaat aan het werk met de profile pagina designen en de login pagina, in JSX. Zodat hij dit na de eerste week een beetje onder de knie heeft. Beau gaat het cms klaar zetten en MDX functionaliteit vanuit een cms.
