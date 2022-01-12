@@ -7,9 +7,9 @@ Er zijn dus meerdere volumes, chapters per volumes en subchapters per chapter. Z
 
 ```jsx
 Content
-  > Title > String
-  > Color > Option(String) // Blue, Green, Yellow of Orange
-  > Markdown > Rich Text // Markdown met jsx (MDX)
+  |> Title > String
+  |> Color > Option(String) // Blue, Green, Yellow of Orange
+  |> Markdown > Rich Text // Markdown met jsx (MDX)
 
 Subchapter
   |-> Theory -> Content
@@ -18,8 +18,12 @@ Subchapter
   |-> Exercise -> Content
 
 Chapter
-  |> Intro -> Content
-  |> Subchapters -> Array(Subchapter)
+  |- Intro -> Content
+  |- Subchapters -> Array(Subchapter) // Een array van het type Subchapter
+
+Volume
+  |- Intro > Content
+  |- Chapters > Array(Chapter) // Een array van het type Chapter
 
 
 ```
