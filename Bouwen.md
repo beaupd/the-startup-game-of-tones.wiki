@@ -30,3 +30,92 @@ Samen met de admin interface van de strapi app en door in de code te duiken, omd
 }
 ```
 Dit is het JSON schema van de volume collection type. Entries van dit type zijn, als ze gepublished zijn, beschikbaar via de api. Dit geld niet voor components deze maak je alleen aan binnen een collection type en zijn daarom niet direct beschikbaar vanuit een api endpoint
+<br/>
+```json
+{
+  "collectionName": "components_content_contents",
+  "info": {
+    "displayName": "content",
+    "icon": "align-justify"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "color": {
+      "type": "enumeration",
+      "enum": [
+        "blue",
+        "green",
+        "yellow",
+        "orange"
+      ]
+    },
+    "markdown": {
+      "type": "richtext"
+    }
+  }
+}
+```
+Dit is het schema van de component type Content.
+<br/>
+```json
+{
+  "collectionName": "components_chapter_chapters",
+  "info": {
+    "displayName": "chapter",
+    "icon": "angle-right",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "intro": {
+      "type": "component",
+      "repeatable": false,
+      "component": "content.content"
+    },
+    "subchapters": {
+      "type": "component",
+      "repeatable": true,
+      "component": "subchapter.subchapter"
+    }
+  }
+}
+```
+Dit is het schema van de chapter component type.
+<br/>
+```json
+{
+  "collectionName": "components_subchapter_subchapters",
+  "info": {
+    "displayName": "subchapter",
+    "icon": "angle-double-right"
+  },
+  "options": {},
+  "attributes": {
+    "theory": {
+      "type": "component",
+      "repeatable": false,
+      "component": "content.content"
+    },
+    "practice": {
+      "type": "component",
+      "repeatable": false,
+      "component": "content.content"
+    },
+    "action": {
+      "type": "component",
+      "repeatable": false,
+      "component": "content.content"
+    },
+    "exercise": {
+      "type": "component",
+      "repeatable": false,
+      "component": "content.content"
+    }
+  }
+}
+```
+Dit is het uiteindelijk gebouwde json schema van de subchapter component type.
+
