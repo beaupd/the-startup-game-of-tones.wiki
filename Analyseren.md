@@ -25,6 +25,8 @@ Volume
   |- Intro -> Content
   |- Chapters -> Array(Chapter) // Een array van het type Chapter
 ```
+In het [Ontwerp](https://github.com/beaupd/the-startup-game-of-tones/wiki/Ontwerpen) gaan we het geanalyseerde ontwerpen om het te kunnen gebruiken binnen de strapi app.
+
 
 ## Dynamische pagina's vanuit CMS
 Omdat er zoveel pagina's zijn binnen de lesmethode met super diverse content hebben wij besloten om vanuit een CMS content in te laden. Maar ook laden we pagina's vanuit een CMS want die zijn ook dynamisch
