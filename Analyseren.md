@@ -25,3 +25,6 @@ Volume
   |- Intro -> Content
   |- Chapters -> Array(Chapter) // Een array van het type Chapter
 ```
+
+## Dynamische pagina's vanuit CMS
+Omdat er zoveel pagina's zijn binnen de lesmethode met super diverse content hebben wij besloten om vanuit een CMS content in te laden. Maar ook laden we pagina's vanuit een CMS want die zijn ook dynamisch
