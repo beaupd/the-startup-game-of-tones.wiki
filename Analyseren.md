@@ -6,12 +6,20 @@ Allereerst is hier de routing structuur van de website vanaf pages:
 Er zijn dus meerdere volumes, chapters per volumes en subchapters per chapter. Zoals aangegeven in het diagram. De dynamische content vanuit het CMS is alleen voor deze pagina's en Theory, Practice, Action en Exercise per subchapter. Eerst heb ik de database types bedacht die nodig zijn om een volledige structuur te maken voor deze dynamische content. Allereerst heb ik een [schets]() gemaakt. De uiteindelijke types kan je ook mooier hieronder zien:
 
 ```jsx
-Content:
+Content
   > Title > String
   > Color > Option(String) // Blue, Green, Yellow of Orange
-  > Markdown > Rich text // Markdown met jsx (MDX)
+  > Markdown > Rich Text // Markdown met jsx (MDX)
 
 Subchapter
+  |-> Theory -> Content
+  |-> Practice -> Content
+  |-> Action -> Content
+  |-> Exercise -> Content
+
+Chapter
+  |> Intro -> Content
+  |> Subchapters -> Array(Subchapter)
 
 
 ```
