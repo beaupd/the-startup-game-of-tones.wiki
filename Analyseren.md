@@ -30,5 +30,8 @@ In het [Ontwerp](https://github.com/beaupd/the-startup-game-of-tones/wiki/Ontwer
 ### Iteratie 2 
 Na een tijdje zoeken lijkt netlifyCMS, een goede optie omdat dit makkelijk in het bestaande project geintegreerd kan worden en binnen de static files bereikbaar is. Eerst maar even [Ontwerpen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Ontwerpen).
 
+### Iteratie 3
+Na nog veel meer CMS's te hebben bekeken lijkt sanity wel een goeie oplossing. Omdat deze gratis deployment heeft en gebruik en erg toegankelijk oogt.
+
 ## Dynamische pagina's vanuit CMS
 Omdat er zoveel pagina's zijn binnen de lesmethode met super diverse content hebben wij besloten om vanuit een CMS content in te laden. Maar ook laden we pagina's vanuit een CMS want die zijn ook dynamisch
