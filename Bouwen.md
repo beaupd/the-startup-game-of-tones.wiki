@@ -120,3 +120,5 @@ Dit is het schema van de chapter component type.
 Dit is het uiteindelijk gebouwde json schema van de subchapter component type.
 Tijdens de [integratie](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren) integreren we de json schema's op de strapi
 
+### Iteratie 2
+Het bouwen lukt en is in principe hetzelfde als bij de vorige iteratie alleen volg ik nu een netlifyCMS setup guide. [Integreren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren)
