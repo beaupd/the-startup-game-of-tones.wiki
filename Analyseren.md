@@ -27,6 +27,8 @@ Volume
 ```
 In het [Ontwerp](https://github.com/beaupd/the-startup-game-of-tones/wiki/Ontwerpen) gaan we het geanalyseerde ontwerpen om het te kunnen gebruiken binnen de strapi app.
 
+### Iteratie 2 
+Na een tijdje zoeken lijkt netlifyCMS, een goede optie omdat dit makkelijk in het bestaande project geintegreerd kan worden en binnen de static files bereikbaar is. Eerst maar even [Ontwerpen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Ontwerpen).
 
 ## Dynamische pagina's vanuit CMS
 Omdat er zoveel pagina's zijn binnen de lesmethode met super diverse content hebben wij besloten om vanuit een CMS content in te laden. Maar ook laden we pagina's vanuit een CMS want die zijn ook dynamisch
