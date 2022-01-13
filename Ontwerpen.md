@@ -22,3 +22,6 @@ Volume
   |- Chapters -> Chapters : Component (repeatable)
 ```
 Tijdens het [bouwen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Bouwen) gaan we het geontwerpte bouwen op de strapi app.
+
+### Iteratie 2 
+Het ontwerp is voor nu het zelfde maar eerst gaan we het [bouwen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Bouwen).
