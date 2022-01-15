@@ -125,7 +125,7 @@ Het bouwen lukt en is in principe hetzelfde als bij de vorige iteratie alleen vo
 
 ### Iteratie 3
 De syntax van de schema's zien er iets anders uit in sanity. Hieronder kan je alle uiteindelijk gebruike schema's zien:
-```json
+```js
 export default {
     name: 'volume',
     title: 'Volume',
@@ -146,7 +146,7 @@ export default {
   };
 ```
 Dit is het schema van een volume
-```json
+```js
 export default {
     export default {
     name: 'chapter',
@@ -168,7 +168,7 @@ export default {
 };
 ```
 Dit is het schema van een chapter
-```json
+```javascript
 export default {
     name: 'subchapter',
     title: 'Subchapter',
@@ -198,3 +198,28 @@ export default {
 };
 ```
 Dit is het schema van een subchapter
+```javascript
+export default {
+    name: 'content',
+    title: 'Content',
+    type: 'object',
+    fields: [
+        {
+            name: 'title',
+            title: 'Side Title',
+            type: 'string',
+        },
+        {
+            name: 'color',
+            title: 'Color',
+            type: 'string',
+        },
+        {
+            name: 'content',
+            title: 'Content',
+            type: 'markdown',
+        },
+    ],
+};
+```
+Dit is het schema van de content type
