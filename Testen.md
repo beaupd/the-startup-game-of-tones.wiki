@@ -3,4 +3,4 @@ Tijdens het testen van de Strapi, zijn we tegen een aantal problemen gelopen. De
 ### Iteratie 2
 De nested structuur van ons project voor de content lijkt toch niet heel nice te werken en het is tot nu toe niet gelukt om MDX werkend te krijgen, markdown wel. We denken dat dit CMS te simpel is voor onze uiteindes. In [analyseren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Analyseren) gaan we hierin verder op itereren.
 ### Iteratie 3
-Naast Sanity hebben we ook de plugin graphql voor sanity gebruikt. Dit om een betere structuur aan de queries te kunnen geven om via api endpoints de data uit het CMS op te vragen hier hebben we een eigen playground omgeving voor die online staat om queries te kunnen testen. 
+Naast Sanity hebben we ook de plugin graphql voor sanity gebruikt. Dit om een betere structuur aan de queries te kunnen geven om via api endpoints de data uit het CMS op te vragen hier hebben we een eigen playground omgeving voor die online staat om queries te kunnen testen. Het werkt volledig en hiermee hebben we het probleem, een CMS voor alle dynamische content, opgelost.
