@@ -122,3 +122,79 @@ Tijdens de [integratie](https://github.com/beaupd/the-startup-game-of-tones/wiki
 
 ### Iteratie 2
 Het bouwen lukt en is in principe hetzelfde als bij de vorige iteratie alleen volg ik nu een netlifyCMS setup guide. [Integreren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren)
+
+### Iteratie 3
+De syntax van de schema's zien er iets anders uit in sanity. Hieronder kan je alle uiteindelijk gebruike schema's zien:
+```json
+export default {
+    name: 'volume',
+    title: 'Volume',
+    type: "document",
+    fields: [
+      {
+        name: 'intro',
+		title: 'Introduction of Volume',
+		type: 'content',
+      },
+      {
+        type: "array",
+        name: "chapters",
+        title: "Chapters",
+        of: [{type: "chapter"}]
+      }
+    ]
+  };
+```
+Dit is het schema van een volume
+```json
+export default {
+    export default {
+    name: 'chapter',
+    title: 'Chapter',
+    type: "object",
+    fields: [
+        {
+            name: 'intro',
+            title: 'Introduction of Chapter',
+            type: 'content',
+        },
+        {
+            type: "array",
+            name: "subchapters",
+            title: "Subchapters",
+            of: [{ type: "subchapter" }]
+        }
+    ]
+};
+```
+Dit is het schema van een chapter
+```json
+export default {
+    name: 'subchapter',
+    title: 'Subchapter',
+    type: "object",
+    fields: [
+        {
+            name: 'theory',
+            title: 'In theory',
+            type: 'content',
+        },
+        {
+            name: 'practice',
+            title: 'In practice',
+            type: 'content',
+        },
+        {
+            name: 'action',
+            title: 'In action',
+            type: 'content',
+        },
+        {
+            name: 'exercise',
+            title: 'In exercise',
+            type: 'content',
+        },
+    ]
+};
+```
+Dit is het schema van een subchapter
