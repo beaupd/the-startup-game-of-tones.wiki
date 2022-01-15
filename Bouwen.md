@@ -133,8 +133,8 @@ export default {
     fields: [
       {
         name: 'intro',
-		title: 'Introduction of Volume',
-		type: 'content',
+        title: 'Introduction of Volume',
+	type: 'content',
       },
       {
         type: "array",
@@ -222,4 +222,4 @@ export default {
     ],
 };
 ```
-Dit is het schema van de content type
+Dit is het schema van de content type. Dit type schema is voor alle content onderdelen gebruikt. In de content type is er een content veld waar markdown in kan zitten. Hierin kan MDX geschreven worden, zo kunnen we alle dynamische content en interactieve componenten binnen de lesmethode handig vormgeven.
