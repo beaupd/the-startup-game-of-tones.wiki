@@ -121,7 +121,7 @@ Dit is het uiteindelijk gebouwde json schema van de subchapter component type.
 Tijdens de [integratie](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren) integreren we de json schema's op de strapi
 
 ### Iteratie 2
-Het bouwen lukt en is in principe hetzelfde als bij de vorige iteratie alleen volg ik nu een netlifyCMS setup guide. [Integreren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren)
+Het bouwen lukt en is in principe hetzelfde als bij de vorige iteratie alleen volg ik nu een [netlifyCMS](https://www.netlifycms.org/docs/nextjs/) setup guide. [Integreren](https://github.com/beaupd/the-startup-game-of-tones/wiki/Integreren)
 
 ### Iteratie 3
 De syntax van de schema's zien er iets anders uit in sanity. Hieronder kan je alle uiteindelijk gebruike schema's zien:
