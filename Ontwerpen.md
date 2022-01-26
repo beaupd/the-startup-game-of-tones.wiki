@@ -28,3 +28,8 @@ Het ontwerp is voor nu het zelfde maar eerst gaan we het [bouwen](https://github
 
 ### Iteratie 3
 Het ontwerp voor de schema's in sanity zijn voor nu genoeg hetzelfde en daarom maak ik geen herontwerp hiervan. [bouwen](https://github.com/beaupd/the-startup-game-of-tones/wiki/Bouwen).
+
+## Schetsen
+
+Omdat er in het prototype nog geen profielpagina aanwezig was heb ik een simpele schets met pen en papier gemaakt.
+
