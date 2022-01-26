@@ -33,5 +33,5 @@ Het ontwerp voor de schema's in sanity zijn voor nu genoeg hetzelfde en daarom m
 
 Omdat er in het prototype nog geen profielpagina aanwezig was heb ik een simpele schets met pen en papier gemaakt.
 
-![profielpagina schets](https://github.com/beaupd/the-startup-game-of-tones/assets/20220112_144830(1).jpg)
+![profielpagina schets](20220112_144830(1).jpg)
 
